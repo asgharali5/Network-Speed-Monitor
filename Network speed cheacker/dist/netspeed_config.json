@@ -1,0 +1,12 @@
+{
+  "font_family": "Consolas",
+  "font_size": 11,
+  "font_bold": true,
+  "text_color": "#ff0000",
+  "bg_color": "#ffffff",
+  "opacity": 0.75,
+  "pos_x": 957,
+  "pos_y": 729,
+  "unit": "auto",
+  "update_interval": 1000
+}
